@@ -110,7 +110,7 @@ Events, certificates, donations, careers and a resume builder behind one login. 
 
 - **My part:** frontend and UI/UX design, with the Sajilo Digital team
 - **Built with:** React, TypeScript, Express, MongoDB, WebAuthn
-- **See it:** [full working](https://arundada9000.vercel.app/work/code-for-change-nepal)
+- **See it:** [codeforchangenepal.com](https://codeforchangenepal.com) · [full working](https://arundada9000.vercel.app/work/code-for-change-nepal)
 
 ---
 
