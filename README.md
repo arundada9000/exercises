@@ -91,7 +91,7 @@ When a hill road goes, the phone tower often goes with it. So a report is writte
 
 - **My part:** frontend and UI/UX design. It began with a hackathon team of four and won InnovateX
 - **Built with:** React, Express, TypeScript, MongoDB, Leaflet, Twilio, Gemini
-- **See it:** [open the app](https://deer-hack-sajilo-sahayata.vercel.app) · [full working](https://arundada9000.vercel.app/work/sajilo-sahayata) · [first version's code](https://github.com/arundada9000/Sajilo-Sahayata), which is public
+- **See it:** [open the app](https://sajilo-sahayata.vercel.app) · [full working](https://arundada9000.vercel.app/work/sajilo-sahayata) · [first version's code](https://github.com/arundada9000/Sajilo-Sahayata), which is public
 
 <sub>In a real emergency call first: police 100, fire 101, ambulance 102.</sub>
 
